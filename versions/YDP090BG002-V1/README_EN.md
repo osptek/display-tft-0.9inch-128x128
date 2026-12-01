@@ -41,7 +41,6 @@
 | Category | File |
 | ---- | ---- |
 | Datasheet | [`ST7735P3_SPEC_P0.1.pdf`](./datasheets/ST7735P3_SPEC_P0.1.pdf) |
-| Datasheet | [`YDP090B002-V1.pdf`](./datasheets/YDP090B002-V1.pdf) |
 | Datasheet | [`YDP090BG002-V1.pdf`](./datasheets/YDP090BG002-V1.pdf) |
 | CAD file | [`YDP090B002-V1.dwg`](./cad/YDP090B002-V1.dwg) |
 | CAD file | [`YDP090BG002-V1 Model.pdf`](./cad/YDP090BG002-V1%20Model.pdf) |

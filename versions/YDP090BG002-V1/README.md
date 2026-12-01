@@ -41,7 +41,6 @@
 | 分类 | 文件 |
 | ---- | ---- |
 | 规格文档 | [`ST7735P3_SPEC_P0.1.pdf`](./datasheets/ST7735P3_SPEC_P0.1.pdf) |
-| 规格文档 | [`YDP090B002-V1.pdf`](./datasheets/YDP090B002-V1.pdf) |
 | 规格文档 | [`YDP090BG002-V1.pdf`](./datasheets/YDP090BG002-V1.pdf) |
 | CAD 图纸 | [`YDP090B002-V1.dwg`](./cad/YDP090B002-V1.dwg) |
 | CAD 图纸 | [`YDP090BG002-V1 Model.pdf`](./cad/YDP090BG002-V1%20Model.pdf) |
